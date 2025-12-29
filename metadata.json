@@ -1,0 +1,5 @@
+{
+  "name": "SmartSpend AI",
+  "description": "An intelligent expense tracker that uses Gemini AI to analyze your spending habits and provide personalized financial insights and optimization tips.",
+  "requestFramePermissions": []
+}
